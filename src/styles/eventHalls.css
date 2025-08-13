@@ -1,0 +1,259 @@
+.event-halls-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.event-halls-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.event-halls-header h1 {
+  font-size: 2.5rem;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.event-halls-header p {
+  color: #6b7280;
+  font-size: 1.125rem;
+}
+
+.halls-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.hall-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  position: relative;
+}
+
+.hall-card:hover {
+  transform: translateY(-4px);
+}
+
+.hall-image {
+  height: 200px;
+  background-color: #f3f4f6;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+.hall-status {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.hall-status[data-status="available"] {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.hall-status[data-status="booked"] {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.hall-content h3 {
+  font-size: 1.25rem;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.hall-capacity {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+}
+
+.hall-price {
+  color: #4f46e5;
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.hall-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.feature-tag {
+  background: #f3f4f6;
+  color: #374151;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+}
+
+.book-hall-btn {
+  width: 100%;
+  background: #4f46e5;
+  color: white;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.book-hall-btn:hover {
+  background: #4338ca;
+}
+
+.book-hall-btn:disabled {
+  background: #e5e7eb;
+  cursor: not-allowed;
+}
+
+/* Booking Modal Styles */
+.booking-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.booking-form {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+}
+
+.booking-form h2 {
+  margin-bottom: 1.5rem;
+  color: #111827;
+}
+
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #374151;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.form-group textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.payment-details {
+  background: #f8fafc;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.payment-details h3 {
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.payment-details p {
+  margin-bottom: 0.5rem;
+  color: #4b5563;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.button-group button {
+  flex: 1;
+  padding: 0.875rem;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.button-group button[type="submit"] {
+  background: #4f46e5;
+  color: white;
+}
+
+.button-group button[type="submit"]:hover {
+  background: #4338ca;
+}
+
+.button-group button[type="button"] {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.button-group button[type="button"]:hover {
+  background: #e5e7eb;
+}
+
+@media (max-width: 768px) {
+  .halls-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .event-halls-header h1 {
+    font-size: 2rem;
+  }
+  
+  .booking-form {
+    padding: 1.5rem;
+  }
+  
+  .button-group {
+    flex-direction: column;
+  }
+} 
